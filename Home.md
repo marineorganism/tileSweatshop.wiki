@@ -1,4 +1,4 @@
-# Welcome to the tileSweatshop wiki!
+# Welcome to the Tile Sweatshop wiki!
 On windows, I liked the program TileStudio for making tiled graphics for games, but on linux there is no such software, so I intend to make some.
 
 ## Intended Features
