@@ -7,7 +7,7 @@ file called 'filename' with tiles of 'tileWidth' width and 'tileHeight' height.
 `tileSweatshop filename` opens the graphical editor for the tileset
 called 'filename'.
 
-`tilesetExport in out` converts the file 'in' to the picture
+`tilesetExport in out` converts the file 'in' to the png
 file 'out'.
 
 `mapCreate name` creates a new map file called 'name'.
